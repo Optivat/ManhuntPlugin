@@ -5,8 +5,10 @@ A Spigot plugin for Minecraft Manhunt: one or more **speedrunners** try to beat 
 [![SpigotMC](https://img.shields.io/badge/SpigotMC-Manhunt-orange)](https://www.spigotmc.org/resources/manhunt.85645/)
 [![Downloads](https://img.shields.io/spiget/downloads/85645?label=downloads)](https://www.spigotmc.org/resources/manhunt.85645/)
 [![Version](https://img.shields.io/spiget/version/85645?label=version)](https://www.spigotmc.org/resources/manhunt.85645/)
+[![Build](https://github.com/Optivat/ManhuntPlugin/actions/workflows/build.yml/badge.svg)](https://github.com/Optivat/ManhuntPlugin/actions/workflows/build.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**Download:** [spigotmc.org/resources/manhunt.85645](https://www.spigotmc.org/resources/manhunt.85645/)
+**Download:** [spigotmc.org/resources/manhunt.85645](https://www.spigotmc.org/resources/manhunt.85645/) · **Docs:** [Wiki](https://github.com/Optivat/ManhuntPlugin/wiki)
 
 ## Features
 
@@ -33,6 +35,7 @@ A Spigot plugin for Minecraft Manhunt: one or more **speedrunners** try to beat 
 |---|---|---|---|
 | `/speedrunner add <player>` | `/runner`, `/speedrunners` | `manhunt.speedrunner` | Make a player a speedrunner |
 | `/speedrunner remove <player>` | | `manhunt.speedrunner` | Turn a speedrunner back into a hunter |
+| `/speedrunner randomize` | | `manhunt.speedrunner` | Pick a random online player as speedrunner |
 | `/manhunt start` | | `manhunt.manhunt` | Start the countdown and begin the hunt |
 | `/manhunt stop` | | `manhunt.manhunt` | Stop the current hunt |
 | `/teamchattoggle` | | none | Toggle between all chat and team chat |
@@ -72,8 +75,12 @@ cd ManhuntPlugin
 mvn package
 ```
 
-The plugin jar is written to `target/`.
+The plugin jar is written to `target/`. Every push is also built by [GitHub Actions](https://github.com/Optivat/ManhuntPlugin/actions), and pushing a `v*` tag publishes a GitHub release with the jar attached.
 
 ## Feedback
 
 Bug reports and feature requests are welcome through [GitHub Issues](https://github.com/Optivat/ManhuntPlugin/issues) or the [SpigotMC discussion page](https://www.spigotmc.org/resources/manhunt.85645/).
+
+## License
+
+[MIT](LICENSE) © 2020 Arnav Gupta (Optivat)

@@ -58,7 +58,7 @@ public boolean onCommand(CommandSender sender, Command command, String label, St
                     return false;
             }
         } else {
-            if(args[1] == "randomize") {
+            if(args.length == 1 && args[0].equalsIgnoreCase("randomize") && !Bukkit.getOnlinePlayers().isEmpty()) {
                 Random random = new Random();
                 Player randomPlayer = (Player) Bukkit.getOnlinePlayers().toArray()[random.nextInt(Bukkit.getOnlinePlayers().size())];
                 main.speedrunners.put(randomPlayer, randomPlayer.getLocation());

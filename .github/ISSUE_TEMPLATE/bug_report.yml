@@ -1,0 +1,39 @@
+name: Bug report
+description: Something in Manhunt isn't working
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. /speedrunner add Steve
+        2. /manhunt start
+        3. ...
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Manhunt version
+      placeholder: "1.2.3"
+    validations:
+      required: true
+  - type: input
+    id: server
+    attributes:
+      label: Server software and Minecraft version
+      placeholder: "Paper 1.20.4"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console errors
+      description: Paste any stack traces from the server console.
+      render: shell
