@@ -95,7 +95,7 @@ public class ManhuntStart implements Listener {
     @EventHandler
     public void onBarter(PiglinBarterEvent e) {
         Random random = new Random();
-        if (random.nextInt(100) > piglinEnderpearlChance) {
+        if (random.nextInt(100) < piglinEnderpearlChance) {
             e.getOutcome().clear();
             ItemStack EnderPearl = new ItemStack(Material.ENDER_PEARL, random.nextInt(3)+1);
             e.getOutcome().add(EnderPearl);

@@ -8,7 +8,7 @@ A Spigot plugin for Minecraft Manhunt: one or more **speedrunners** try to beat 
 [![Build](https://github.com/Optivat/ManhuntPlugin/actions/workflows/build.yml/badge.svg)](https://github.com/Optivat/ManhuntPlugin/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**Download:** [spigotmc.org/resources/manhunt.85645](https://www.spigotmc.org/resources/manhunt.85645/) · **Docs:** [Wiki](https://github.com/Optivat/ManhuntPlugin/wiki)
+**Download:** [spigotmc.org/resources/manhunt.85645](https://www.spigotmc.org/resources/manhunt.85645/) · **Docs:** [Documentation](docs/README.md)
 
 ## Features
 
@@ -51,7 +51,7 @@ manhunt_start_countdown: 10
 compass_cooldown_time: 2
 # Internal world counter. Do not edit.
 number_worlds: 0
-# Ender pearl chance for piglin bartering (percent)
+# Percent chance a piglin barter gives ender pearls
 piglin_enderpearl_chance: 50
 # Seconds before the worlds reset after a game ends
 world_restart_timer: 30
